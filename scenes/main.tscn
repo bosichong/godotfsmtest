@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://dhlbmf2nb5w73"]
+
+[ext_resource type="PackedScene" uid="uid://cqvoobnbmm2ut" path="res://scenes/player.tscn" id="1_o5qli"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_o5qli"]
+
+[node name="main" type="Node2D"]
+
+[node name="Player" parent="." instance=ExtResource("1_o5qli")]
+position = Vector2(589, 317)
+
+[node name="Node2D" type="Node2D" parent="."]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Node2D"]
+position = Vector2(590, 319)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/StaticBody2D"]
+shape = SubResource("WorldBoundaryShape2D_o5qli")
